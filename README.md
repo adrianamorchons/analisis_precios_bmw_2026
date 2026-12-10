@@ -1,31 +1,38 @@
-# 🚗 Análisis Estratégico de Pricing de BMW (Europa 2026) y Proyección Euro 7
+# 🌍 Estrategia de Geo-Pricing, Arbitraje Transfronterizo y Elasticidad de Márgenes: Caso Europa (2026)
 
-Este proyecto analiza el catálogo de precios de BMW en 2026 comparando mercados clave (España, Alemania, Francia, Portugal e Italia) frente a Suiza como referencia neutral. Utiliza técnicas avanzadas de ciencia de datos para identificar oportunidades de arbitraje geográfico, simular modelos de financiación y evaluar el impacto de las nuevas normativas de emisiones.
-
----
-
-### 📈 Conclusiones Clave e Impacto de Negocio
-* **Riesgo por Normativa Euro 7:** El análisis proyecta que los costes fijos de homologación (límites estrictos y tasas de partículas en frenos/neumáticos) impactarán de forma desproporcionada a los modelos de acceso. Esto provocará un incremento porcentual drástico en su precio final, reduciendo el margen comercial de BMW y dificultando gravemente la fidelización y captura de nuevos clientes.
-* **Brecha de Arbitraje Geográfico:** Se detectaron diferencias críticas de precios entre países donde el precio máximo llega a duplicar o triplicar el de origen, abriendo ventanas de oportunidad para la importación.
-* **Codependencia Global:** Los mapas de calor demuestran una correlación lineal casi perfecta (~1) entre los precios europeos a pesar de las barreras fiscales, confirmando que las estrategias se rigen por factores macroeconómicos globales unificados.
+Proyecto de **Pricing Analytics, Inteligencia Competitiva y Modelado Financiero** desarrollado en **Python** (`pandas`, `numpy`, `plotly`) y **SQL**. A partir de un dataset construido mediante **extracción propia de datos** en 6 mercados europeos (España, Alemania, Francia, Italia, Portugal y Suiza como *benchmark* neutral), el estudio evalúa la **discriminación geográfica de precios (*Geo-Pricing*)**, la **sensibilidad al precio en segmentos de entrada (CAC/Retención)** y el **impacto de costes regulatorios (Normativa Euro 7)** en los márgenes comerciales.
 
 ---
 
-### 🛠️ Estructura del Proyecto y Metodología
-El proyecto se divide en módulos que cubren desde la ingesta de datos (datasets creados mediante extracción propia de las webs oficiales por país) hasta la analítica visual y financiera:
-* `data/`: Contiene los conjuntos de datos limpios y unificados.
-* `notebooks/`: Código analítico (`pandas` para calidad del dato, limpieza de strings y manejo de outliers por método IQR).
-* `images/`: Gráficos interactivos generados para el soporte de decisiones.
-* 'sql/': Script utilizado para analizar el DataFrame generado con Python. 
+## 💡 Conclusiones Clave e Impacto de Negocio (*Key Insights*)
+
+* **Compresión de Márgenes y Riesgo de Conversión (Impacto Euro 7):** El modelado proyecta que los costes fijos regulatorios y de homologación penalizan de forma desproporcionada a los productos de gama de entrada (*entry-level*). En un entorno de comercio electrónico o consumo, trasladar este sobrecoste fijo al PVP provoca un salto porcentual drástico en el segmento más sensible al precio, erosionando el margen unitario y frenando la **adquisición y fidelización de nuevos clientes**.
+* **Brechas de Arbitraje Geográfico (*Cross-Border Pricing*):** Se identifican asimetrías críticas entre mercados donde el precio máximo llega a **duplicar o triplicar** el precio de origen, evidenciando ventanas de arbitraje transfronterizo y oportunidades de optimización de tarifas regionales (*Localized Pricing*).
+* **Sincronización Macroeconómica Global:** Las matrices de correlación muestran una relación lineal cercana a **1 (~1.0)** entre las estructuras de precios de los distintos países pese a las diferencias fiscales (IVA e impuestos locales), demostrando una política de fijación de precios centralizada (*Global Base Pricing*) sobre la que se aplican ajustes locales.
 
 ---
 
-### 📊 Análisis Técnico y Visualizaciones Incluidas
-1. **Distribución por Países:** Histogramas para evaluar la concentración de precios base.
-2. **Detección de Outliers:** Boxplots para aislar gamas de gran lujo (como las variantes M y XM).
-3. **Matrices de Correlación:** Mapas de calor para validar la sincronización de precios transfronterizos.
-4. **Impacto Fiscal y Financiero:** Simulaciones lineales de carga de IVA y modelos de crédito indexados a las condiciones de BMW Select (TAE, TIN y cuotas).
+## 🛠️ Arquitectura del Proyecto y Metodología
 
-## 📄 Tablas y Documentación
-* [Catálogo de Precios BMW 2026 por Mercado (PDF)](docs/bmw_prices_2026.pdf)
-* [Análisis Completo de Impacto Normativa Euro 7 (PDF)](docs/analisis_precios_bmw_euro7.pdf)
+El flujo de trabajo abarca desde la recolección y calidad del dato hasta el análisis estadístico, SQL y modelado financiero:
+
+* `docs/`: Informes ejecutivos y catálogos detallados en formato PDF.
+* `graphics/`: Visualizaciones interactivas y estáticas generadas con `plotly` para soporte a la toma de decisiones.
+* `sql/`: Consultas analíticas en SQL ejecutadas sobre el dataset estructurado para segmentación y comparativas multipaís.
+* `ANALISIS_BMW_PRECIOS_2026.ipynb`: Cuaderno principal con ingesta propia, limpieza de *strings*, tratamiento estadístico de *outliers* mediante el **método IQR (Rango Intercuartílico)** y simulaciones financieras.
+
+---
+
+## 📊 Análisis Técnico y Visualizaciones Incluidas
+
+1. **Distribución de Precios por Mercado:** Histogramas comparativos para evaluar la concentración de precios base y el posicionamiento por país.
+2. **Segmentación y Detección de *Outliers* (Método IQR):** *Boxplots* para aislar el comportamiento de los productos *Ultra-Premium* (gamas M y XM) frente al catálogo general (*core catalog*).
+3. **Sincronización de Precios Transfronterizos:** Mapas de calor (*Heatmaps*) de correlación para medir la codependencia tarifaria entre mercados europeos.
+4. **Simulación Fiscal y Financiación (*Embedded Finance*):** Modelos lineales de impacto de IVA y simulaciones de pago aplazado/financiación indexadas a condiciones reales (TAE, TIN y cálculo de cuotas mensuales), clave para estrategias de conversión en productos de ticket alto.
+
+---
+
+## 📄 Documentación y Reportes Ejecutivos
+
+* 📊 [Catálogo de Precios por Mercado 2026 (PDF)](docs/bmw_prices_2026.pdf)
+* 📑 [Análisis Completo de Impacto Regulatorio Euro 7 (PDF)](docs/analisis_precios_bmw_euro7.pdf)
