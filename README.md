@@ -37,6 +37,7 @@ El flujo de trabajo abarca desde la recolección y calidad del dato en los porta
 * 📊 [Catálogo de Precios BMW 2026 por Mercado (PDF)](docs/bmw_prices_2026.pdf)
 * 📑 [Análisis Completo de Impacto Normativa Euro 7 (PDF)](docs/analisis_precios_bmw_euro7.pdf)
 
+
 ## 📊 Análisis Técnico y Visualizaciones Incluidas
 
 A continuación se muestra una selección de las visualizaciones principales generadas en el estudio *(puedes explorar el resto de gráficas en la carpeta [`graphics/`](graphics/))*:
@@ -52,4 +53,5 @@ A continuación se muestra una selección de las visualizaciones principales gen
 
 4. **Simulación Fiscal y Financiación (*Embedded Finance*):** Modelos lineales de impacto de IVA y simulaciones de financiación indexadas a condiciones reales de **BMW Select** (TAE, TIN y cálculo de cuotas mensuales), clave para estrategias de conversión en productos de ticket alto.
    ![Simulación Fiscal y Financiación](graphics/output4.png)
+
 
