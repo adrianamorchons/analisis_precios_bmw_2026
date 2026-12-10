@@ -23,15 +23,6 @@ El flujo de trabajo abarca desde la recolección y calidad del dato en los porta
 
 ---
 
-## 📊 Análisis Técnico y Visualizaciones Incluidas
-
-1. **Distribución de Precios por Mercado:** Histogramas comparativos para evaluar la concentración de precios base de BMW y su posicionamiento por país.
-2. **Segmentación y Detección de *Outliers* (Método IQR):** *Boxplots* para aislar el comportamiento de los modelos *Ultra-Premium* (gamas M y XM) frente al catálogo general (*core catalog*).
-3. **Sincronización de Precios Transfronterizos:** Mapas de calor (*Heatmaps*) de correlación para medir la codependencia tarifaria entre mercados europeos.
-4. **Simulación Fiscal y Financiación (*Embedded Finance*):** Modelos lineales de impacto de IVA y simulaciones de financiación indexadas a condiciones reales de **BMW Select** (TAE, TIN y cálculo de cuotas mensuales), clave para estrategias de conversión en productos de ticket alto.
-
----
-
 ## 📄 Documentación y Reportes Ejecutivos
 
 * 📊 [Catálogo de Precios BMW 2026 por Mercado (PDF)](docs/bmw_prices_2026.pdf)
@@ -42,16 +33,18 @@ El flujo de trabajo abarca desde la recolección y calidad del dato en los porta
 
 A continuación se muestra una selección de las visualizaciones principales generadas en el estudio *(puedes explorar el resto de gráficas en la carpeta [`graphics/`](graphics/))*:
 
-1. **Distribución de Precios por Mercado:** Histogramas comparativos para evaluar la concentración de precios base de BMW y su posicionamiento por país.
-   ![Distribución de Precios por Mercado](graphics/output1.png)
+1. **Distribución y Comparativa de Precios por Mercado:** Evaluación de la concentración de precios base de BMW y su posicionamiento por país.
+
+![Precios BMW M4 Coupé en España y Alemania](graphics/output1.png)
 
 2. **Segmentación y Detección de *Outliers* (Método IQR):** *Boxplots* para aislar el comportamiento de los modelos *Ultra-Premium* (gamas M y XM) frente al catálogo general (*core catalog*).
-   ![Segmentación y Outliers IQR](graphics/output2.png)
+
+![Segmentación y Outliers IQR](graphics/AQUI_EL_NUMERO_DEL_BOXPLOT.png)
 
 3. **Sincronización de Precios Transfronterizos:** Mapas de calor (*Heatmaps*) de correlación para medir la codependencia tarifaria entre mercados europeos.
-   ![Matriz de Correlación de Precios](graphics/output3.png)
+
+![Matriz de Correlación de Precios](graphics/output2.png)
 
 4. **Simulación Fiscal y Financiación (*Embedded Finance*):** Modelos lineales de impacto de IVA y simulaciones de financiación indexadas a condiciones reales de **BMW Select** (TAE, TIN y cálculo de cuotas mensuales), clave para estrategias de conversión en productos de ticket alto.
-   ![Simulación Fiscal y Financiación](graphics/output4.png)
 
-
+![Simulación Fiscal y Financiación](graphics/output4.png)
