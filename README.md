@@ -39,7 +39,7 @@ A continuación se muestra una selección de las visualizaciones principales gen
 
 2. **Segmentación y Detección de *Outliers* (Método IQR):** *Boxplots* para aislar el comportamiento de los modelos *Ultra-Premium* (gamas M y XM) frente al catálogo general (*core catalog*).
 
-![Segmentación y Outliers IQR](graphics/AQUI_EL_NUMERO_DEL_BOXPLOT.png)
+![Segmentación y Outliers IQR](graphics/output12.png)
 
 3. **Sincronización de Precios Transfronterizos:** Mapas de calor (*Heatmaps*) de correlación para medir la codependencia tarifaria entre mercados europeos.
 
